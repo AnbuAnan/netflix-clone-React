@@ -1,15 +1,24 @@
-# netflix-clone-boilerplate
+# Netflix Clone — Design Brief (fork)
 
-## Here is the expected output
+> Fork of [Kalvium-Program/netflix-clone-boilerplate](https://github.com/Kalvium-Program/netflix-clone-boilerplate): the design assets and target UI for a Netflix home-page clone exercise.
 
-![](https://github.com/Kalvium-Program/netflix-clone-boilerplate/blob/main/assets/Netflix%20Web%20UI.png?raw=true)
+![Fork](https://img.shields.io/badge/type-fork-lightgrey)
+![Assets](https://img.shields.io/badge/contents-design%20assets-blue)
 
-Fork this repo and get started with the cloning project.
+## Implementation
 
-## Additional details:
-Use color picker extensions link [colorpick-eyedropper](https://chrome.google.com/webstore/detail/colorpick-eyedropper/) in Google chrome to get the exact colors used in the webpage.
+My React implementation lives in **[netflix-Homepage](https://github.com/AnbuAnan/netflix-Homepage)** — navbar, featured banner, ranked Top 10 rows and footer built as React components.
 
-The font used: Roboto & Nunito Sans
+## Target UI
 
+![Netflix Web UI](assets/Netflix%20Web%20UI.png)
 
-If you need more icons you can visit [flaticons.com](https://www.flaticon.com/)
+## Brief
+
+- Fonts: **Roboto** and **Nunito Sans**
+- Exact colours: pick from the reference image (e.g. a colour-picker browser extension)
+- Extra icons: [flaticon.com](https://www.flaticon.com/)
+
+## Credits
+
+Original boilerplate and assets by [Kalvium-Program](https://github.com/Kalvium-Program).
